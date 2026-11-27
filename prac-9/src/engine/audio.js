@@ -1,10 +1,9 @@
 import * as THREE from "three";
-import effectFiles from "../sounds/effects/*.{mp3,m4a,wav}";
-import voiceFiles from "../sounds/voice/*.{mp3,m4a,wav}";
 import { renderer } from "./stage.js";
 import { sleep } from "./tweens.js";
 import { sounds, narration, recording } from "../data/film.js";
 import { organs } from "../data/organs.js";
+import { effectFiles, voiceFiles } from "../data/sounds.js";
 
 const { fileName, preferredType } = recording;
 const voices = [narration.intro, ...Object.values(organs).flatMap(organ => organ.voices)].map(voiceKey);
@@ -64,11 +63,11 @@ function effectKey(name) {
   return `effects/${name}`;
 }
 
-function urlsByName(matches, folder = "") {
-  return Object.fromEntries(Object.entries(matches).map(([name, byExtension]) => [folder + name, Object.values(byExtension)[0]]));
+function urlsByName(files, folder) {
+  return Object.fromEntries(Object.entries(files).map(([name, url]) => [folder + name, url]));
 }
 
-const warnMissing = names => names.forEach(name => console.warn(`Sound missing: src/sounds/${name} (.mp3, .m4a or .wav)`));
+const warnMissing = names => names.forEach(name => console.warn(`Sound missing: ${name} (add it to src/data/sounds.js)`));
 
 function loadSound([name, url]) {
   const keep = buffer => (buffers[name] = buffer);
