@@ -28,9 +28,9 @@ Resolución de las prácticas de la asignatura Informática Gráfica, impartida 
 ### Progreso General
 
 <div align="center">
-  <img src="https://api.barbuilder.dev/percentage/89?color=4c71ff" alt="Progress">
+  <img src="https://api.barbuilder.dev/percentage/90?color=4c71ff" alt="Progress">
 
-  **89% completado** (8/9 prácticas)
+  **90% completado** (9/10 prácticas)
 
   <br>
 
@@ -44,7 +44,8 @@ Resolución de las prácticas de la asignatura Informática Gráfica, impartida 
   | **Práctica 6** | Sistema Solar interactivo en `three.js` | ![Completada](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square) | [Ver Práctica 6](./prac-6) | [Ver en CodeSandbox](https://codesandbox.io/p/sandbox/github/alejandra-rs/prac-IG/tree/main/prac-6) |
   | **Práctica 7** | Visualización de datos geográficos de plásticos | ![Completada](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square) | [Ver Práctica 7](./prac-7) | [Ver en CodeSandbox](https://codesandbox.io/p/sandbox/github/alejandra-rs/prac-IG/tree/main/prac-7) |
   | **Práctica 8** | Composiciones con _shaders_ de fragmento | ![Completada](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square) | [Ver Práctica 8](./prac-8) | - |
-  | **Práctica 9** | - | ![Pendiente](https://img.shields.io/badge/Estado-Pendiente-orange?style=flat-square) | - | - |
+  | **Práctica 9** | Animación del sistema digestivo | ![Completada](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square) | [Ver Práctica 9](./prac-9) | [Ver en CodeSandbox](https://codesandbox.io/p/sandbox/github/alejandra-rs/prac-IG/tree/main/prac-9) |
+  | **Práctica 10** | - | ![Pendiente](https://img.shields.io/badge/Estado-Pendiente-orange?style=flat-square) | - | - |
 
 </div>
 

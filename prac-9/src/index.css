@@ -1,0 +1,53 @@
+:root {
+  --blush: #fbeaf0;
+  --rose: #ed93b1;
+  --night: #1a0a0c;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: min(100vw, 177.78vh);
+  height: min(56.25vw, 100vh);
+}
+
+button {
+  position: absolute;
+  z-index: 2;
+  padding: 14px 22px;
+  border: 1px solid var(--rose);
+  border-radius: 10px;
+  background: var(--night);
+  color: var(--blush);
+  font: 18px system-ui, sans-serif;
+  cursor: pointer;
+}
+
+#startButton {
+  left: 50%;
+  top: 60%;
+  transform: translate(-50%, -50%);
+}
+
+#recordButton {
+  right: 12px;
+  bottom: 12px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+#recordButton.on {
+  background: #b3203f;
+}
+
+.hidden {
+  display: none;
+}
